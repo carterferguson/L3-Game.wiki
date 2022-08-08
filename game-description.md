@@ -1,31 +1,32 @@
 What is it?
-A 2 player tank on tank game similar to popular tank trouble. two different maps with different obstacles and aesthetics with the players selecting what map at the start through a prompt. Each player will have 3 lives and will be Player vs Player until one is our of lives it will then proceed to give a time taken and score based off how many lives and time spent to win .
+Similar to the popular game Space Invaders the player will be flying through space and engaging enemies heading down the screen avoiding crashing into each other. This will be further developed version of my game last year that will optimize its running and ease of use in code readability.
 
+New features for this version will be drops giving score or energy that can be used to add charges to the power shot. 
+after a certain score is met I can switch it to an updated map with a new background.
 
 
 How do you win? 
-Eliminating the other players tank 3 times 
+Survive until you reach 100 score 
  
 
 How do you lose? 
-by being eliminated 3 times by the other player 
-
+colliding with any enemy ship will result in an immediate death and loss.
  
 
 How do you play the game/ controls? 
-player one will use the WSDA keys for movement and Space to shoot. player two will use the Arrow keys for movement and Right Shift to fire
+WSDA keys for movement and space bar to fire standard shots and Q to fire the high power shot 
  
 
 What sprites are involved?  
-Two different colored tanks with multiple directions to account for movement
- 
+A player sprite sheet and an enemy sprite
+and a pickup crate.
 
 How does each sprite behave?  
-the sprites will animate based of movement direction and will also have a firing animation 
+the sprites will animate off moving forwards and a firing animation showing a flash 
  
 
 What variables/ constants will you need?  
-Will need vars to store information regarding score, username and map selection along side the standard bits for movements and arrays for the sprite sheets
+Will need vars to store information regarding score, username and map change  along side the standard bits for movements and arrays for the sprite sheets
 constants will be used to identify the game size and the key numbers for movement  
  
 
